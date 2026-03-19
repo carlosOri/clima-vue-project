@@ -9,7 +9,7 @@ export default function useClima() {
     const key = import.meta.env.VITE_API_KEY
     const error = ref('');
     const obtenerCoordenadas = async (ciudad, pais) => {
-        const url = `http://api.openweathermap.org/geo/1.0/direct?q=${ciudad},${pais}&limit=1&appid=${key}`;
+        const url = `https://api.openweathermap.org/geo/1.0/direct?q=${ciudad},${pais}&limit=1&appid=${key}`;
 
         try {
             const { data } = await axios(url);
